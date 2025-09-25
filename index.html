@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Age Calculator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-container">
+        
+        <div class="column-left">
+            <h1>Welcome to Age Calculator</h1>
+            <p>Enter your details below.</p>
+            <div class="input-container">
+                <input type="text" id="nameInput" placeholder="Your Name">
+                <input type="date" id="birthDate">
+            </div>
+            
+            <!-- NEW: Button Group for Centering -->
+            <div class="button-group">
+                <button id="calculateBtn">Calculate Age</button>
+                <button id="resetBtn" class="reset-btn">Reset</button>
+            </div>
+    
+            <div id="quoteBox" class="quote-box hidden">
+                <p id="quoteText"></p>
+            </div>
+
+            <div id="result" class="result-container hidden">
+                <p>Your age is:</p>
+                <h3><span id="years">-</span> years <span id="months">-</span> months <span id="days">-</span> days</h3>
+            </div>
+        </div>
+
+        <div id="rightColumn" class="column-right hidden">
+            <div class="extra-info-grid">
+                <div class="info-box">
+                    <h4>Born On</h4>
+                    <p id="dayOfWeek">-</p>
+                </div>
+                <div class="info-box">
+                    <h4>Zodiac Sign</h4>
+                    <p id="zodiacSign">-</p>
+                </div>
+                <div class="info-box countdown-box">
+                    <h4>Next Birthday</h4>
+                    <p id="nextBirthday">-</p>
+                    <small id="nextBirthdayDay"></small>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h4>Total Time Lived</h4>
+                <p><strong id="totalWeeks">-</strong> weeks</p>
+                <p><strong id="totalDays">-</strong> days</p>
+                <p><strong id="totalHours">-</strong> hours</p>
+                <p><strong id="totalMinutes">-</strong> minutes</p>
+            </div>
+
+            <div class="info-box">
+                <h4>Your Age On Other Planets</h4>
+                <div class="planet-grid">
+                    <div>Mercury: <strong id="mercuryAge">-</strong> yrs</div>
+                    <div>Venus: <strong id="venusAge">-</strong> yrs</div>
+                    <div>Mars: <strong id="marsAge">-</strong> yrs</div>
+                    <div>Jupiter: <strong id="jupiterAge">-</strong> yrs</div>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h4>Upcoming Milestones</h4>
+                <ul id="milestonesList">
+                    <li>-</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Created by <a href="https://www.sudiptaroy.info/" target="_blank">Sudipta Roy Akash</a></p>
+        <div class="social-links">
+            <a href="https://github.com/devsudipta" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/sudiptaroyakash/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://x.com/sudiptaroyakash" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.facebook.com/sudiptaroy.info" target="_blank"><i class="fab fa-facebook"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
